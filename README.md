@@ -16,7 +16,7 @@ Jin Song Dong<sup>1</sup>, Cheston Tan<sup>2</sup>, Harold Soh<sup>1</sup>, Davi
 
 **A curated reading list for semantic action safety in embodied AI**
 
-[🧭 Taxonomy](#taxonomy-at-a-glance) · [📄 Paper List](#surveyed-papers) · [📚 Related Papers](#related-papers) · [🧪 Replication](#replication) · [🤝 Contributing](#contributing)
+[🧭 Taxonomy](#taxonomy-at-a-glance) · [📄 Paper List](#surveyed-papers) · [📚 Related Papers](#related-papers) · [🧪 Replication](#replication) · [🤝 Contributing](#contributing) · [📑 Citation](#citation)
 
 </div>
 
@@ -33,19 +33,25 @@ Choosing a safety approach for a robot starts with understanding what must be pr
 
 ### 🗺️ Figure 1. Human-centered VLA safety taxonomy
 
-[![Lifecycle taxonomy of human-centered VLA safety across design, deployment, and validation.](_figures/figure-1-taxonomy.png)](_figures/Fig-teaser_final_shortened_2.pdf)
+<p align="center">
+  <a href="_figures/Fig-teaser_final_shortened_2.pdf"><img src="_figures/figure-1-taxonomy.png" alt="Lifecycle taxonomy of human-centered VLA safety across design, deployment, and validation." width="100%"></a>
+</p>
 
 ### 📊 Figure 2. VLA safety research landscape
 
 The survey's corpus analysis shows where the cited work concentrates across embodiments, lifecycle stages, and human, environmental, and social safety scenarios.
 
-[![Charts of paper volume, robot embodiments, lifecycle stages, and human, environmental, and social safety scenarios.](_figures/figure-2-landscape.png)](_figures/Fig-meta_v2.pdf)
+<p align="center">
+  <a href="_figures/Fig-meta_v2.pdf"><img src="_figures/figure-2-landscape.png" alt="Charts of paper volume, robot embodiments, lifecycle stages, and human, environmental, and social safety scenarios." width="100%"></a>
+</p>
 
 ### 🗓️ Figure 3. Research milestones
 
 The survey traces a progression linking safety data, semantic control, runtime intervention, and validation.
 
-[![Timeline of milestones in safety data, semantic control, runtime intervention, and validation.](_figures/figure-3-milestones.png)](_figures/Fig-milestones_2.pdf)
+<p align="center">
+  <a href="_figures/Fig-milestones_2.pdf"><img src="_figures/figure-3-milestones.png" alt="Timeline of milestones in safety data, semantic control, runtime intervention, and validation." width="80%"></a>
+</p>
 
 ## 🔎 Overview
 
@@ -68,6 +74,7 @@ The collection centers on three complementary stages:
 - [🧪 Replication](#replication)
 - [🔗 Related Projects](#related-projects)
 - [🤝 Contributing](#contributing)
+- [📑 Citation](#citation)
 
 <a id="taxonomy-at-a-glance"></a>
 
@@ -336,7 +343,9 @@ These methods evaluate imagined rollouts before execution. They broaden filterin
 
 Control-level filters above act near motor outputs; the task-level guardrails below inspect plans and skill calls. These architectures show where each check enters the action pipeline.
 
-[![Diagrams of monolithic, hierarchical, and agent-based vision-language-action systems.](_figures/figure-4-vla-paradigms.png)](_figures/Fig-VLA-types_final_2.pdf)
+<p align="center">
+  <a href="_figures/Fig-VLA-types_final_2.pdf"><img src="_figures/figure-4-vla-paradigms.png" alt="Diagrams of monolithic, hierarchical, and agent-based vision-language-action systems." width="65%"></a>
+</p>
 
 <details open>
 <summary><b>🚧 2. Task-Level Guardrail</b></summary>
@@ -555,7 +564,9 @@ Scenario-generation methods synthesize rare or counterfactual failures that fixe
 
 Across the cited design, deployment, and validation work, the survey identifies four linked requirements and the gaps that remain for each.
 
-[![Four requirements for semantic action safety and their corresponding open challenges.](_figures/figure-5-synthesis.png)](_figures/Fig-synthesis-of-requirements_2.pdf)
+<p align="center">
+  <a href="_figures/Fig-synthesis-of-requirements_2.pdf"><img src="_figures/figure-5-synthesis.png" alt="Four requirements for semantic action safety and their corresponding open challenges." width="90%"></a>
+</p>
 
 <a id="related-papers"></a>
 
@@ -657,6 +668,23 @@ The [🧪 `_replication/`](_replication/) folder contains the code, schema, and 
 ## 🤝 Contributing
 
 Contributions are welcome. When suggesting a paper, please include its title, canonical URL, venue or arXiv identifier, publication year!
+
+<a id="citation"></a>
+
+## 📑 Citation
+
+If you find this survey or repository useful in your research, please consider citing:
+
+```bibtex
+@misc{chung2026humancentered,
+  title        = {Towards Human-Centered Safety in Vision-Language-Action Robot Control: A Survey and Outlook},
+  author       = {Chung, Nhat and Nguyen, Toan and Hu, Tianrun and Xing, Yun and Jiang, Puming and Vu, Tuan-Anh and Qu, Bohao and Zhang, Yedi and Cao, Yue and Zhang, Jie and Guo, Qing and Wang, Yue and Cheng, Ming-Ming and Dong, Jin Song and Tan, Cheston and Soh, Harold and Hsu, David and Seita, Daniel and Tsang, Ivor},
+  year         = {2026},
+  howpublished = {Preprints.org},
+  url          = {https://www.preprints.org/frontend/manuscript/9faa311408eba52cd22bace7555e1bba/download_pub},
+  note         = {Project website: \url{https://human-centered-vla.github.io/}}
+}
+```
 
 ---
 
