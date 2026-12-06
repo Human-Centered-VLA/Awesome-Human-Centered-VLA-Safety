@@ -2,7 +2,7 @@
 
 # 🤖 Towards Human-Centered Safety in Vision-Language-Action Robot Control
 
-### 📝 A Survey and Outlook
+### [🌐 Project Website](https://human-centered-vla.github.io/) · [📄 Paper](https://www.preprints.org/frontend/manuscript/9faa311408eba52cd22bace7555e1bba/download_pub)
 
 Nhat Chung<sup>1,2,\*</sup>, Toan Nguyen<sup>3,\*</sup>, Tianrun Hu<sup>1</sup>, Yun Xing<sup>4</sup>, Puming Jiang<sup>1</sup>, Tuan-Anh Vu<sup>5</sup>, Bohao Qu<sup>2</sup>,<br>
 Yedi Zhang<sup>1</sup>, Yue Cao<sup>7</sup>, Jie Zhang<sup>2</sup>, Qing Guo<sup>1,6,†</sup>, Yue Wang<sup>3</sup>, Ming-Ming Cheng<sup>6</sup>,<br>
