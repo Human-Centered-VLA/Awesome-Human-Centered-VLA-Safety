@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Towards Human-Centered Safety in Vision-Language-Action Robot Control
+# 🤖 Towards Human-Centered Safety in Generative Robot Control
 
 ### [🌐 Project Website](https://human-centered-vla.github.io/) · [📄 Paper](https://www.preprints.org/frontend/manuscript/9faa311408eba52cd22bace7555e1bba/download_pub)
 
